@@ -36,7 +36,6 @@ pnpm-debug.log*
 # =========================
 # Environment variables
 # =========================
-.env*
 !.env.example
 
 # =========================
@@ -49,7 +48,6 @@ Thumbs.db
 # =========================
 # IDE / Editors
 # =========================
-.vscode/
 .idea/
 
 # =========================
@@ -88,3 +86,4 @@ temp/
 # Deployment (Vercel)
 # =========================
 .vercel/
+config.bat
